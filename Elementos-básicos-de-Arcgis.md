@@ -72,3 +72,7 @@ Los procesos geométricos dependerán del tipo de información con la que estemo
 Si la información de la capa se encuentra en puntos es posible calcular las coordenadas x (latitud) y (longitud), si la capa contiene líneas es posible calcular el largo de cada tramo de línea y si la información se encuentra contenida en polígonos es posible calcular tanto el área como el perímetro de las unidades espaciales.
 
 
+
+https://youtu.be/rS6LXBKDI1E
+
+
