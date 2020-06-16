@@ -60,5 +60,15 @@ Los elementos no tienen que ser adyacentes para hacer el union. Los input layers
 
 ### 3. Tabla de contenido (BDF)  de un shapefile.
 
+Cada shapefile contiene una tabla asociada en formato DBF. Para ver la tabla de un archivo vectorial en ArcMap hacer clic derecho sobre una capa y seleccionar Open Attribute Table. Una tabla está estructurada en filas y columnas. Cada fila se puede considerar como un objeto que contiene valores en diferentes campos. Una columna se restringe a un solo tipo de datos y se considera como un campo. En una tabla se pueden añadir tantos campos como se requieran.
+
+
+
+**Cálculos de Geométricos**
+Los procesos geométricos dependerán del tipo de información con la que estemos trabajando, ya sean puntos, líneas o polígonos. Para realizar cálculos sobre la geometría de los elementos debemos hacer click con el botón derecho sobre el campo de almacenará los resultados de los cálculos y seleccionar la opción Calculate Geometry.
+
+
+
+Si la información de la capa se encuentra en puntos es posible calcular las coordenadas x (latitud) y (longitud), si la capa contiene líneas es posible calcular el largo de cada tramo de línea y si la información se encuentra contenida en polígonos es posible calcular tanto el área como el perímetro de las unidades espaciales.
 
 
