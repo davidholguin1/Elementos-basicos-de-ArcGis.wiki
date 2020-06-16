@@ -29,6 +29,19 @@ En ArcGIS el formato de archivo vectorial más usado es el .SHP (Shapefile). Un 
 * Polígonos 
 
 
+
+**Ventana principal de ArcMap**
+
+
+
+ArcGIS contiene un conjunto de aplicaciones para resolver problemas geográficos del mundo real a través de una secuencia de operaciones espaciales. ArcMap es la aplicación central que permite ejecutar las tareas habituales y de análisis avanzado, así como mostrar los resultados por medio de atractivos mapas impresos o digitales.
+
+
+La estructura de la ventana principal de ArcMap (Figura 1) proporciona una Barra de menús, y debajo de la misma se encuentran las Barras de herramientas que pueden personalizarse desde el menú “Customize”. En la parte izquierda se localiza la Tabla de contenidos, lugar donde se encuentran todas las capas participantes. A la derecha y en sentido vertical se localizan los Paneles Results, ArcToolbox, Catalog, Search, etc., que se pueden activar independientemente. Para explorar la información geográfica existe la Vista de datos (Data View), y para diseñar el mapa antes de su publicación la vista de composición del mapa (Layout View).
+
+
+![Visor ArcMap](https://github.com/davidholguin1/Elementos-basicos-de-ArcGis/blob/master/visor%20arcmap.png)
+
 ### 2. Geo procesos Básicos.
 **¿Qué es una proyección?**
 La proyección intenta representar geométricamente la superficie de la Tierra, la cual es curva, sobre una superficie plana. 
