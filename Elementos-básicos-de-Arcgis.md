@@ -79,14 +79,14 @@ Si la información de la capa se encuentra en puntos es posible calcular las coo
 https://youtu.be/rS6LXBKDI1E
 
 
-** Video sobre como generar una capa de centroides**
+**Video sobre como generar una capa de centroides**
 
 
 
 https://youtu.be/OyrIYcw6OIk
 
 
-** videos sobre como exportar objetos seleccionados**
+**videos sobre como exportar objetos seleccionados**
 
 
 
