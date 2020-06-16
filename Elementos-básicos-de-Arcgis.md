@@ -78,7 +78,7 @@ Dentro de ArcMap, las herramientas de ArctoolBox, son las que confieren a la apl
 
 **Centroide:** o  baricentro  es el punto de una superficie contenida en una figura geométrica plana tal que cualquier recta que pasa por él divide a dicho segmento en dos partes de igual momento respecto a dicha recta. En física, el baricentro de un cuerpo material coincide con el centro de masas del mismo cuando el cuerpo es homogéneo (densidad uniforme) o cuando la distribución de materia en el cuerpo tiene ciertas propiedades, tales como la simetría.[4]
 
-## 3. Tabla de contenido (BDF)  de un shapefile.
+### 3. Tabla de contenido (BDF)  de un shapefile.
 
 **Añadir columnas a una tabla**
 
