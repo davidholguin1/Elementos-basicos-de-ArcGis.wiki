@@ -73,18 +73,37 @@ Si la información de la capa se encuentra en puntos es posible calcular las coo
 
 
 **Video sobre donde descargar los mapas**
+
+
+
 https://youtu.be/rS6LXBKDI1E
 
 
 ** Video sobre como generar una capa de centroides**
+
+
+
 https://youtu.be/OyrIYcw6OIk
 
 
 ** videos sobre como exportar objetos seleccionados**
+
+
+
+
+
 https://youtu.be/5J4hDGNE-fg
+
+
+
 https://youtu.be/VKGyIqV8pII
 
+
 **Videos sobre como Disolver e intersectar poligonos en ArcGis**
+
+
+
+
 https://youtu.be/Gl1RTDPJ_WA
 https://youtu.be/Day7UNtv1dU
 
