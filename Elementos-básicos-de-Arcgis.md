@@ -145,7 +145,7 @@ https://youtu.be/Day7UNtv1dU
 **Si desea conocer sobre geoprocesos utilizando el programa ArcGIS**
 
 
-https://github.com/davidholguin1/An-lisis-espacial-aplicado--Bit-cora-de-geo-procesos-utilizando-el-programa-ArcGIS/wiki/Home/_edit
+https://github.com/davidholguin1/An-lisis-espacial-aplicado--Bit-cora-de-geo-procesos-utilizando-el-programa-ArcGIS/wiki
 
 
 **Bibliográfia**
