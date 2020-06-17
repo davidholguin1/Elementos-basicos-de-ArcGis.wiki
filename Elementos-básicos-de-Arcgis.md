@@ -1,4 +1,4 @@
-## ENTRENAMIENTO DEL MODELO DE ESTRUCTURA URBANA 
+![buffer](https://github.com/davidholguin1/Elementos-basicos-de-ArcGis/blob/master/buffer.png)## ENTRENAMIENTO DEL MODELO DE ESTRUCTURA URBANA 
 **Contenido**
 1. `Conceptos Básicos.`
 2. `Geo procesos Básicos.`
