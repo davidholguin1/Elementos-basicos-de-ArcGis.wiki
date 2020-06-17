@@ -146,7 +146,7 @@ https://youtu.be/Gl1RTDPJ_WA
 https://youtu.be/Day7UNtv1dU
 
 
-**videos sobre como generar zonas de i9nfluencia (Buffer)
+**Videos sobre como generar zonas de influencia (Buffer)**
 
 
 
