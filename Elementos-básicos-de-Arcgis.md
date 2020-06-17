@@ -1,4 +1,4 @@
-![buffer](https://github.com/davidholguin1/Elementos-basicos-de-ArcGis/blob/master/buffer.png)## ENTRENAMIENTO DEL MODELO DE ESTRUCTURA URBANA 
+## ENTRENAMIENTO DEL MODELO DE ESTRUCTURA URBANA 
 **Contenido**
 1. `Conceptos Básicos.`
 2. `Geo procesos Básicos.`
@@ -63,7 +63,7 @@ Dentro de ArcMap, las herramientas de ArctoolBox, son las que confieren a la apl
 
 **Buffer:** O zonas de influencia son polígonos creados a partir de una entidad a una distancia establecida. Este análisis espacial permite conocer la superficie afectada (p.ej. establecimiento de una fábrica), las zonas de influencia (p.ej. apertura de una vía dentro de un área protegida), la afectación por un contaminante (p.ej. fertilizantes), y el alcance de antenas (p.ej. telecomunicaciones o radares meteorológicos). Con la herramienta Buffer se pueden crear zonas de influencia para puntos, líneas y polígonos.
 
-
+![buffer](https://github.com/davidholguin1/Elementos-basicos-de-ArcGis/blob/master/buffer.png)
 
 **Dissolve:** Esta herramienta unifica la información geográfica en base a un atributo, es decir realiza una fusión contigua de la información que comparte un valor idéntico dentro de la tabla de atributos. Permite simplificar los elementos visuales de la cartografía, así como los registros de la tabla de atributos.
 
