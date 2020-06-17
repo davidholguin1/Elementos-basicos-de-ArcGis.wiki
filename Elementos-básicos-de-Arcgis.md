@@ -68,12 +68,16 @@ Dentro de ArcMap, las herramientas de ArctoolBox, son las que confieren a la apl
 **Dissolve:** Esta herramienta unifica la información geográfica en base a un atributo, es decir realiza una fusión contigua de la información que comparte un valor idéntico dentro de la tabla de atributos. Permite simplificar los elementos visuales de la cartografía, así como los registros de la tabla de atributos.
 
 
+![dissolve](https://github.com/davidholguin1/Elementos-basicos-de-ArcGis/blob/master/dissolve.png)
+
 
 **Merge:** Integra y reduce a un solo polígono los elementos seleccionados. Es necesario decidir que elemento definirá los atributos del polígono resultante. Los polígonos a integrar pueden ser espacialmente disjuntos [3].
 
 
 
 **Intersect:** Permite crear un nuevo polígono cuando se seleccionan dos polígonos que tienen un área de intersección. El nuevo elemento se crea sólo para el área de intersección y los polígonos originales se mantienen. El nuevo polígono queda sobre el área de intersección original [1].
+
+![intersect](https://github.com/davidholguin1/Elementos-basicos-de-ArcGis/blob/master/intersect.png)
 
 
 **Centroide:** o  baricentro  es el punto de una superficie contenida en una figura geométrica plana tal que cualquier recta que pasa por él divide a dicho segmento en dos partes de igual momento respecto a dicha recta. En física, el baricentro de un cuerpo material coincide con el centro de masas del mismo cuando el cuerpo es homogéneo (densidad uniforme) o cuando la distribución de materia en el cuerpo tiene ciertas propiedades, tales como la simetría.[4]
