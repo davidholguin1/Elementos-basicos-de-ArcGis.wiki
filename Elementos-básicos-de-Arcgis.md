@@ -146,6 +146,17 @@ https://youtu.be/Gl1RTDPJ_WA
 https://youtu.be/Day7UNtv1dU
 
 
+**videos sobre como generar zonas de i9nfluencia (Buffer)
+
+
+
+https://youtu.be/Iyy-aK167Ak
+
+
+https://youtu.be/q0EIg1DnQzo
+
+
+
 **Si desea conocer sobre geoprocesos utilizando el programa ArcGIS**
 
 
