@@ -107,21 +107,21 @@ Para calcular el área, el perímetro o la longitud de las distintas entidades e
 
 
 
-**Video sobre donde descargar los mapas**
+**Vídeo sobre donde descargar los mapas**
 
 
 
 https://youtu.be/rS6LXBKDI1E
 
 
-**Video sobre como generar una capa de centroides**
+**Vídeo sobre como generar una capa de centroides**
 
 
 
 https://youtu.be/OyrIYcw6OIk
 
 
-**videos sobre como exportar objetos seleccionados**
+**vídeos sobre como exportar objetos seleccionados**
 
 
 
@@ -134,7 +134,7 @@ https://youtu.be/5J4hDGNE-fg
 https://youtu.be/VKGyIqV8pII
 
 
-**Videos sobre como Disolver e intersectar poligonos en ArcGis**
+**Vídeos sobre como Disolver e intersectar poligonos en ArcGis**
 
 
 
@@ -146,7 +146,7 @@ https://youtu.be/Gl1RTDPJ_WA
 https://youtu.be/Day7UNtv1dU
 
 
-**Videos sobre como generar zonas de influencia (Buffer)**
+**Vídeos sobre como generar zonas de influencia (Buffer)**
 
 
 
@@ -155,6 +155,10 @@ https://youtu.be/Iyy-aK167Ak
 
 https://youtu.be/q0EIg1DnQzo
 
+
+**Vídeo como utilizar la calculadora geométrica**
+
+https://youtu.be/UABS81abEnw
 
 
 **Si desea conocer sobre geoprocesos utilizando el programa ArcGIS**
