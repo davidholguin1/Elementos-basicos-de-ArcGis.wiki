@@ -68,7 +68,7 @@ Dentro de ArcMap, las herramientas de ArctoolBox, son las que confieren a la apl
 **Dissolve:** Esta herramienta unifica la información geográfica en base a un atributo, es decir realiza una fusión contigua de la información que comparte un valor idéntico dentro de la tabla de atributos. Permite simplificar los elementos visuales de la cartografía, así como los registros de la tabla de atributos.
 
 
-![dissolve](https://github.com/davidholguin1/Elementos-basicos-de-ArcGis/blob/master/dissolve.png)
+![dissolve](https://github.com/davidholguin1/Elementos-basicos-de-ArcGis/blob/master/dissolve.png) Fuente: ArcGis pro
 
 
 **Merge:** Integra y reduce a un solo polígono los elementos seleccionados. Es necesario decidir que elemento definirá los atributos del polígono resultante. Los polígonos a integrar pueden ser espacialmente disjuntos [3].
